@@ -18,7 +18,7 @@ Build Tool: Vite
 
 Cara menjalankan
 ```bash
-git clone
+git clone https://github.com/tehsisrigulabatu/FP-DATABASE-RKA.git
 ```
 
 Di terminal 1
