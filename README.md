@@ -16,6 +16,21 @@ Autentikasi: Laravel Fortify
 
 Build Tool: Vite
 
+Cara menjalankan
+```bash
+git clone
+```
+
+Di terminal 1
+```bash
+npm run dev
+```
+
+Di terminal 2
+```bash
+php artisan serve
+```
+
 ✨ Fitur Utama
 1. Sistem Kasir (Point of Sales)
 Katalog Menu Interaktif: Menampilkan daftar menu beserta foto, harga, dan sisa stok.
